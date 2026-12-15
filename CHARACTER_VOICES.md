@@ -13,3 +13,6 @@ Voz práctica, afectuosa y conciliadora; voseo espontáneo, humor discreto, clar
 
 ## Tebaldo
 Voz cortante, categórica, formalidad desafiante; apellido, respeto, honor y deuda moral. No confundirlo con agresividad genérica ni darle el humor de Mercucio. Arco: violencia colectiva, humillación ante Capuleto, desafío y muerte. We Will Rock You y Another One Bites the Dust enmarcan su violencia. Revisión v2.5: siete bloques hablados; mayúsculas intactas. Pendiente cotejo original y lectura escénica.
+
+## Nodriza
+Voz popular, corporal, maternal, digresiva; humor de experiencia y exageración cotidiana. Contraste con Mercucio: afecto antes que exhibición verbal. Ante Capuleto defiende a Julieta; ante su aparente muerte pierde el humor. Sail Away Sweet Sister sustituye buena parte del conflicto de la Nodriza con Julieta: el libreto actual no contiene consejo explícito de casarse con Paris; no añadirlo sin cotejo y decisión dramatúrgica. Revisión v2.6: 15 bloques; mayúsculas intactas. Pendiente lectura y cotejo original.
