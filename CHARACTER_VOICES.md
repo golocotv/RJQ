@@ -7,3 +7,6 @@ Poeta lúcida, incisiva, concreta. Desarma convenciones mediante preguntas, lóg
 
 ## Mercucio
 Poeta anárquico: parodia, dobles sentidos, humor corporal, cambios de registro, réplicas que reciclan imágenes ajenas. Su irreverencia encubre su propia adhesión al honor; la muerte quiebra el juego verbal y acusa a ambas familias. Don't Stop Me Now contrapone su desafío a la gravedad con el peso emocional de Romeo. Revisión v2.3: 14 bloques; líneas en mayúsculas intactas. Pendiente lectura escénica y cotejo original.
+
+## Benvolio
+Voz práctica, afectuosa y conciliadora; voseo espontáneo, humor discreto, claridad antes que ornamentación. Ajusta registro ante adultos y autoridad. Arco: confidente, mediador, testigo, mensajero de la tragedia. Su impotencia contrasta con su deseo de evitar conflictos. Revisión v2.4: 13 bloques, líneas en mayúsculas intactas; pendiente cotejo original y lectura escénica.
