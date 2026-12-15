@@ -22,3 +22,6 @@ Poeta de contradicciones naturales: remedio/veneno, fe/razón, vida/muerte, tiem
 
 ## Capuleto
 Patriarca de prestigio, anfitrión cordial, padre protector que confunde amor y propiedad. Registro formal con Paris, familiar con sobrino e hija, ruptura hacia violencia coloquial. Motivos: techo, consentimiento, herencia, flor y helada. Arco: libertad concedida, autoridad amenazada, coerción, duelo. Revisión v2.8: nueve bloques modificados; mayúsculas intactas. Pendiente cotejo original y lectura escénica.
+
+## Señora Capuleto
+Voz de una mujer de familia prestigiosa que aprendió a confundir el deber con el deseo. Dicción cuidada, voseo familiar, vocabulario de clase (apellido, familia, deber); imágenes breves que dejan entrever una vida decidida por otros. Arco: educa a Julieta en el matrimonio como destino, exige justicia desde la lealtad de sangre, anticipa la reacción de su marido, intenta ponerle un límite y queda expuesta por su violencia. I Want to Break Free es su primera expresión abierta de libertad, compartida con su hija. Ante la aparente muerte, el lenguaje pierde toda compostura. Revisión v2.9: 14 bloques modificados de 18 intervenciones habladas; canciones, acotaciones y demás personajes intactos. No anticipar explícitamente la confesión musical. Pendiente cotejo con original y lectura escénica.
