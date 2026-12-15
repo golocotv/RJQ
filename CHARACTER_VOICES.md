@@ -4,3 +4,6 @@ Poeta adolescente porteño. Idealiza, convierte emociones en imágenes, juega co
 
 ## Julieta
 Poeta lúcida, incisiva, concreta. Desarma convenciones mediante preguntas, lógica, ironía y dobles sentidos; no imita la imaginería de Romeo. Arco: obediencia irónica, juego intelectual en la fiesta, cuestionamiento del apellido, impaciencia cómica, resistencia familiar, aislamiento y lenguaje desnudo. Revisión acumulativa v2.2: 21 bloques. Canciones intactas. Pendiente lectura conjunta y cotejo original.
+
+## Mercucio
+Poeta anárquico: parodia, dobles sentidos, humor corporal, cambios de registro, réplicas que reciclan imágenes ajenas. Su irreverencia encubre su propia adhesión al honor; la muerte quiebra el juego verbal y acusa a ambas familias. Don't Stop Me Now contrapone su desafío a la gravedad con el peso emocional de Romeo. Revisión v2.3: 14 bloques; líneas en mayúsculas intactas. Pendiente lectura escénica y cotejo original.
