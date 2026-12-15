@@ -19,3 +19,6 @@ Voz popular, corporal, maternal, digresiva; humor de experiencia y exageración 
 
 ## Fray Lorenzo
 Poeta de contradicciones naturales: remedio/veneno, fe/razón, vida/muerte, tiempo/eternidad. Registro culto accesible, voseo paternal, ironía discreta. Arco: observador, consejero, estratega confiado, hombre desbordado por el fracaso. A Kind of Magic expresa confianza y deseo de acabar con el odio, no garantía sobrenatural. Revisión v2.7: 11 bloques; mayúsculas intactas; instrucciones de la poción y acciones sin cambios. Pendiente cotejo original, lectura escénica y revisión de encabezado duplicado en acto II escena 7.
+
+## Capuleto
+Patriarca de prestigio, anfitrión cordial, padre protector que confunde amor y propiedad. Registro formal con Paris, familiar con sobrino e hija, ruptura hacia violencia coloquial. Motivos: techo, consentimiento, herencia, flor y helada. Arco: libertad concedida, autoridad amenazada, coerción, duelo. Revisión v2.8: nueve bloques modificados; mayúsculas intactas. Pendiente cotejo original y lectura escénica.
