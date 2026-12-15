@@ -1,0 +1,17 @@
+/* RJQ semantic paragraph styles */
+#script{--font:Georgia;--size:17px;--leading:1.5;--indent:24px;--song-bg:#000;--song-fg:#fff;--speaker-weight:700;font-family:var(--font),serif;font-size:var(--size);line-height:var(--leading);white-space:normal}
+#script p{white-space:pre-wrap;margin:0 0 .25em;overflow-wrap:anywhere}
+#script .act,#script .scene,#script .prologue,#script .epilogue{text-align:center;color:#111;font-weight:700;margin:1.6em 0 .9em;break-after:avoid}
+#script .title{text-align:center;font-size:1.5em;font-weight:bold}
+#script .character{text-align:center;font-weight:var(--speaker-weight);color:#111;margin:1em 0 .25em;break-after:avoid}
+#script .dialogue{padding-inline:var(--indent)}
+#script .direction{font-style:italic;margin:.65em 0}
+#script .song-title,#script .lyrics,#script .song-character{background:var(--song-bg);color:var(--song-fg);margin:0;padding:.15em 1em;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+#script .song-title{font-weight:bold;margin-top:1em;padding:.65em 1em;white-space:normal}
+#script .song-character{text-align:center;font-weight:bold;padding-top:.6em}
+#script .highlight{outline:2px solid #d9a326;background:#ffe49b;color:#111}
+#stylePanel{border:1px solid #666;border-radius:8px;padding:12px;margin:12px 0}
+#stylePanel summary{cursor:pointer;font-weight:bold}
+#stylePanel .controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}
+#stylePanel input[type=range]{width:100%;padding:0}
+@media print{#stylePanel{display:none}#script{font-size:var(--size)}}
