@@ -15,3 +15,8 @@
 #stylePanel .controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}
 #stylePanel input[type=range]{width:100%;padding:0}
 @media print{#stylePanel{display:none}#script{font-size:var(--size)}}
+
+/* Song title alone uses reversed colors. */
+#script .lyrics,#script .song-character{background:transparent;color:inherit;padding:.15em var(--indent);margin:0;}
+#script .lyrics{text-transform:uppercase;}
+#script .song-character{font-weight:var(--speaker-weight);margin-top:1em;}
