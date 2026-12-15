@@ -1,0 +1,2 @@
+# RJQ
+Desarrollar adaptaciones teatrales en español rioplatense del libreto RJQ 2010, preservando la dramaturgia y las canciones de Queen. Mantener versiones acumulativas, revisables y aptas para ensayo.
