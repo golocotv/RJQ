@@ -10,3 +10,6 @@ Poeta anárquico: parodia, dobles sentidos, humor corporal, cambios de registro,
 
 ## Benvolio
 Voz práctica, afectuosa y conciliadora; voseo espontáneo, humor discreto, claridad antes que ornamentación. Ajusta registro ante adultos y autoridad. Arco: confidente, mediador, testigo, mensajero de la tragedia. Su impotencia contrasta con su deseo de evitar conflictos. Revisión v2.4: 13 bloques, líneas en mayúsculas intactas; pendiente cotejo original y lectura escénica.
+
+## Tebaldo
+Voz cortante, categórica, formalidad desafiante; apellido, respeto, honor y deuda moral. No confundirlo con agresividad genérica ni darle el humor de Mercucio. Arco: violencia colectiva, humillación ante Capuleto, desafío y muerte. We Will Rock You y Another One Bites the Dust enmarcan su violencia. Revisión v2.5: siete bloques hablados; mayúsculas intactas. Pendiente cotejo original y lectura escénica.
