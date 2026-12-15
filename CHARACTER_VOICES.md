@@ -16,3 +16,6 @@ Voz cortante, categórica, formalidad desafiante; apellido, respeto, honor y deu
 
 ## Nodriza
 Voz popular, corporal, maternal, digresiva; humor de experiencia y exageración cotidiana. Contraste con Mercucio: afecto antes que exhibición verbal. Ante Capuleto defiende a Julieta; ante su aparente muerte pierde el humor. Sail Away Sweet Sister sustituye buena parte del conflicto de la Nodriza con Julieta: el libreto actual no contiene consejo explícito de casarse con Paris; no añadirlo sin cotejo y decisión dramatúrgica. Revisión v2.6: 15 bloques; mayúsculas intactas. Pendiente lectura y cotejo original.
+
+## Fray Lorenzo
+Poeta de contradicciones naturales: remedio/veneno, fe/razón, vida/muerte, tiempo/eternidad. Registro culto accesible, voseo paternal, ironía discreta. Arco: observador, consejero, estratega confiado, hombre desbordado por el fracaso. A Kind of Magic expresa confianza y deseo de acabar con el odio, no garantía sobrenatural. Revisión v2.7: 11 bloques; mayúsculas intactas; instrucciones de la poción y acciones sin cambios. Pendiente cotejo original, lectura escénica y revisión de encabezado duplicado en acto II escena 7.
