@@ -1,0 +1,2 @@
+# Estilo A — Clasicismo contemporáneo rioplatense
+Adaptación poético-dramática no naturalista, de fidelidad conceptual y emocional, con actualización semántica y resonancia sociocultural argentina contemporánea. Expresión elevada, teatral, musical, clara, sin referencias partidarias explícitas. Clásica en su expresión, contemporánea en su significado, argentina en su sensibilidad.
