@@ -11,7 +11,7 @@
 @media(max-width:820px){.shell{grid-template-columns:1fr;padding:13px 12px;gap:12px}.sidebar{position:static;max-height:none;overflow:visible}.panel{padding:12px;margin:0}.scene-panel{display:none}.sidebar .panel>h2{display:none}.mobile-select{display:grid}.filter-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.panel label+label{margin-top:0}.panel .searchlabel{grid-column:1/-1}.checkrow{margin-top:10px}.bookmark-button{margin-top:8px}.summary{align-items:center}.summary h2{font-size:23px}.summary .controls{flex-wrap:wrap;justify-content:flex-end;max-width:160px}.summary .controls button{padding:8px;min-width:38px;font-size:12px}.reader{padding:24px 15px}.music-grid{grid-template-columns:1fr}.topnav{padding:7px 10px}.topnav button{flex:1 1 auto;font-size:13px;padding:9px 8px}.topnav .font-button{flex:0 0 auto}.headerlink{font-size:11px}header{padding:13px 16px}.brandmark{font-size:28px}.brand h1{font-size:15px}.brand small{font-size:10px}.summary .sub{font-size:12px}.script .parallel>div{padding:7px;font-size:.83em}.script .song{margin:19px 0 10px}.practice-actions button{min-width:110px}.notes{padding:13px}}
 @media(max-width:390px){.brand{gap:8px}.brandmark{font-size:24px}.topnav{gap:2px}.topnav button{font-size:12px;padding:8px 5px}.summary h2{font-size:19px}.script .parallel{gap:0}.practice-card{padding:14px}.filter-grid{grid-template-columns:1fr}}
 @media print{header,.topnav,.sidebar,.summary .controls,.notes,.footer-nav,.song-info,.music-grid,.fineprint{display:none!important}body{background:white}.shell{display:block;max-width:none;padding:0}.reader{border:0;box-shadow:none;padding:0}.summary{display:none}.script{font-size:11pt}.script .song{print-color-adjust:exact;-webkit-print-color-adjust:exact}.script .own{background:none;box-shadow:none}.script .character,.script .heading{break-after:avoid}}
-.headerlink.print-button{background:transparent;border:1px solid #6a5b63;color:#f8f2ee;text-decoration:none;border-radius:8px;font-weight:600;min-height:40px;padding:8px 12px;cursor:pointer}.headerlink.print-button:hover{background:#43363e}@media print{.print-button{display:none!important}}</style>
+.headerlink.print-button{background:transparent;border:1px solid #6a5b63;color:#f8f2ee;text-decoration:none;border-radius:8px;font-weight:600;min-height:40px;padding:8px 12px;cursor:pointer}.headerlink.print-button:hover{background:#43363e}@media print{.print-button{display:none!important}}.audio-library{padding:16px;margin:0 0 15px}.audio-library summary{font-weight:750;font-size:16px;cursor:pointer}.library-count{float:right;font-size:12px;font-weight:600;color:var(--muted)}.import-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.import-grid input,.track-player input[type=file]{max-width:100%;min-width:0;font-size:12px}.import-queue{display:grid;gap:8px;margin-top:12px}.queue-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,220px);gap:8px;align-items:center;background:#f5f0ea;padding:8px 10px;border-radius:8px}.queue-item span{font-size:12px;overflow-wrap:anywhere}.queue-item select{width:100%;max-width:100%;font-size:12px}.import-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.track-player{width:100%;border-top:1px solid var(--line);padding-top:12px}.track-mode{display:flex;gap:6px}.track-mode button{flex:1}.track-mode button.active{background:var(--red-pale);border-color:var(--red);color:var(--red-dark)}.track-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:10px 0}.track-tools label{display:flex;align-items:center;gap:6px}.track-tools .checkrow{margin:0}.track-tools select{min-height:38px;padding:6px}.track-player audio{width:100%}.track-player>label{margin-top:10px}@media(max-width:600px){.import-grid{grid-template-columns:1fr}.queue-item{grid-template-columns:1fr}.library-count{float:none;display:block}.audio-library{padding:12px}}@media print{.audio-library,.track-player{display:none!important}}</style>
 </head>
 <body>
 <header><div class="brand"><div class="brandmark">RJQ</div><div><h1>Sala de ensayos</h1><small>Romeo + Julieta + Queen · Libreto español v1.0</small></div></div><button class="headerlink print-button" id="printPage" type="button">Imprimir</button></header>
@@ -29,7 +29,7 @@
 <div class="footer-nav"><button id="lowerPrev">← Anterior</button><button id="lowerNext">Siguiente →</button></div>
 <section class="notes card"><h3>Mis notas de ensayo</h3><textarea id="notes" placeholder="Anotá movimientos, intenciones o indicaciones para esta escena…"></textarea><p id="noteStatus" class="notes-status">Se guardan en este dispositivo.</p></section>
 </section>
-<section id="songsView" class="hidden"><div class="summary"><div><h2>Canciones</h2><p class="sub" id="songMeta">24 números musicales</p></div></div><div id="songGrid" class="music-grid"></div><div id="songDetail" class="hidden"><div class="song-info card"><div class="title"><h3 id="songTitle"></h3><p id="songPerformers"></p></div><button id="goSongScene">Ir a la escena ↗</button><label>Audio de ensayo (archivo propio)<input id="audioInput" type="file" accept="audio/*"></label><audio id="player" controls class="hidden"></audio><p class="fineprint" id="audioStatus" style="width:100%;margin:0">Elegí una pista de tu dispositivo. No se sube ni se comparte.</p></div><article id="songReader" class="reader script"></article></div></section>
+<section id="songsView" class="hidden"><div class="summary"><div><h2>Canciones</h2><p class="sub" id="songMeta">24 números musicales</p></div></div><details id="audioLibrary" class="card audio-library" open><summary>Mis pistas de ensayo <span id="libraryCount" class="library-count">0 guardadas</span></summary><p class="fineprint">Descargá los archivos autorizados desde la carpeta de Google Drive compartida por producción. Importá cada grupo por separado. Las pistas quedan solo en este navegador: no se suben a GitHub.</p><div class="import-grid"><label>Originales editados<input id="importOriginal" type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label><label>Karaoke editado<input id="importKaraoke" type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label></div><p class="fineprint">Usá el número de canción del libreto al comienzo del nombre, por ejemplo: <strong>02 - We Will Rock You.mp3</strong>. Podés corregir cada asignación antes de guardar.</p><div id="importQueue" class="import-queue hidden"></div><div id="importActions" class="hidden import-actions"><button id="saveImport" class="primary" type="button">Guardar pistas asignadas</button><button id="cancelImport" type="button">Cancelar</button></div><p id="importStatus" class="fineprint" role="status" aria-live="polite"></p></details><div id="songGrid" class="music-grid"></div><div id="songDetail" class="hidden"><div class="song-info card"><div class="title"><h3 id="songTitle"></h3><p id="songPerformers"></p></div><button id="goSongScene">Ir a la escena ↗</button><div class="track-player"><div class="track-mode" role="group" aria-label="Versión de audio"><button type="button" data-track-mode="original" class="active">Original</button><button type="button" data-track-mode="karaoke">Karaoke</button></div><p class="fineprint" id="audioStatus" style="margin:6px 0">No hay una pista importada para esta versión.</p><audio id="player" controls preload="metadata" class="hidden"></audio><div class="track-tools"><label>Velocidad <select id="audioSpeed"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option selected value="1">1×</option><option value="1.1">1,1×</option><option value="1.25">1,25×</option></select></label><label class="checkrow"><input id="audioLoop" type="checkbox"> Repetir pista</label><button id="removeTrack" type="button" class="subtle hidden">Quitar pista</button></div><label>Importar archivo para esta canción y versión<input id="audioInput" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label></div></div><article id="songReader" class="reader script"></article></div></section>
 <section id="practiceView" class="hidden"><div class="summary"><div><h2>Memorizar</h2><p class="sub" id="practiceMeta">Practicá tus intervenciones con sus pies.</p></div></div><div id="practiceBody" class="card practice-card"></div></section>
 </main></div>
 <script>
@@ -115,12 +115,114 @@ function renderSongs(){
  renderSongDetail()
 }
 function selectSong(id){song=id;stopAudio();renderSongs();requestAnimationFrame(()=>$('songDetail').scrollIntoView({behavior:'smooth',block:'start'}))}
-function stopAudio(){if(audioURL){URL.revokeObjectURL(audioURL);audioURL=null}$('player').pause();$('player').removeAttribute('src');$('player').load();$('player').classList.add('hidden');$('audioInput').value='';$('audioStatus').textContent='Elegí una pista de tu dispositivo. No se sube ni se comparte.'}
+
+let audioMode='original', audioDB=null, audioIndex=new Map(), importQueue=[], activeTrackKey='', audioToken=0;
+const validAudio=f=>/^audio\//i.test(f.type)||/\.(mp3|m4a|wav|ogg|flac|aac|opus|aif|aiff)$/i.test(f.name);
+const trackKey=(id,mode)=>id+'|'+mode;
+function openAudioDB(){
+ return new Promise((resolve,reject)=>{
+  if(!window.indexedDB){reject(Error('Este navegador no permite guardar archivos localmente.'));return}
+  const request=indexedDB.open('rjq-tracks-v1',1);
+  request.onupgradeneeded=()=>{if(!request.result.objectStoreNames.contains('tracks'))request.result.createObjectStore('tracks',{keyPath:'key'})};
+  request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error||Error('No se pudo abrir el almacenamiento local.'));
+ })
+}
+function audioRequest(mode,operation){
+ return new Promise((resolve,reject)=>{
+  if(!audioDB){reject(Error('El almacenamiento local no está disponible.'));return}
+  try{
+   const tx=audioDB.transaction('tracks',mode),req=operation(tx.objectStore('tracks'));let result;
+   if(req){req.onsuccess=()=>{result=req.result};req.onerror=()=>reject(req.error)}
+   tx.oncomplete=()=>resolve(result);tx.onerror=()=>reject(tx.error||Error('No se pudo guardar la pista.'));tx.onabort=()=>reject(tx.error||Error('La operación fue interrumpida.'))
+  }catch(e){reject(e)}
+ })
+}
+async function refreshAudioIndex(){
+ if(!audioDB)return;
+ const keys=await audioRequest('readonly',store=>store.getAllKeys());audioIndex=new Map(keys.map(k=>[k,true]));
+ $('libraryCount').textContent=keys.length+' guardadas';if(keys.length)$('audioLibrary').open=false;
+}
+function cleanTrackTitle(s){return norm(s).replace(/\.[a-z0-9]{2,5}$/i,'').replace(/[_–—-]+/g,' ').replace(/\b(original|karaoke|instrumental|edited|editado|rjq|mp3)\b/g,' ').replace(/\s+/g,' ').trim()}
+function guessSong(file){
+ const title=cleanTrackTitle(file.name),raw=file.name.trim(),number=raw.match(/^(?:#\s*)?0*(\d{1,2})(?:[\s._–—-]|$)/);
+ if(number){const n=Number(number[1]);const song=data.songs.find(s=>s.number===n);if(song)return song.id}
+ const matches=data.songs.filter(s=>title===cleanTrackTitle(s.title)||title.includes(cleanTrackTitle(s.title)));
+ // Reprises or multiple musical numbers with the same title must be assigned explicitly.
+ const exact=matches.filter(s=>title===cleanTrackTitle(s.title));
+ if(exact.length===1&&matches.every(s=>s.title===exact[0].title||!title.includes(cleanTrackTitle(s.title))))return exact[0].id;
+ return matches.length===1?matches[0].id:''
+}
+function renderImportQueue(){
+ const root=$('importQueue');root.replaceChildren();const show=importQueue.length>0;
+ root.classList.toggle('hidden',!show);$('importActions').classList.toggle('hidden',!show);
+ for(const item of importQueue){
+  const row=node('div','queue-item');row.append(node('span','',item.file.name+' · '+(item.mode==='original'?'Original':'Karaoke')));
+  const select=node('select');select.setAttribute('aria-label','Asignar '+item.file.name);select.append(new Option('Elegir canción…',''),...data.songs.map(s=>new Option('#'+s.number+' · '+s.title,s.id)));select.value=item.songId;select.onchange=()=>{item.songId=select.value};row.append(select);root.append(row)
+ }
+}
+function queueFiles(fileList,mode){
+ let skipped=0;
+ for(const file of fileList){if(!validAudio(file)){skipped++;continue}
+  importQueue.push({file,mode,songId:guessSong(file)})
+ }
+ renderImportQueue();$('importStatus').textContent=importQueue.length+' archivos pendientes de asignación'+(skipped?' · '+skipped+' archivos no compatibles':'')+'.'
+}
+function recordFor(songId,mode,file){return {key:trackKey(songId,mode),songId,mode,name:file.name,blob:file,modified:Date.now()}}
+async function putTracks(items){
+ await audioRequest('readwrite',store=>{for(const it of items)store.put(recordFor(it.songId,it.mode,it.file))});
+ await refreshAudioIndex()
+}
+async function saveQueue(){
+ const valid=importQueue.filter(x=>x.songId);
+ if(!valid.length){$('importStatus').textContent='Asigná al menos una canción antes de guardar.';return}
+ if(valid.length!==importQueue.length){$('importStatus').textContent='Hay archivos sin asignar. Elegí una canción para cada archivo o cancelá la importación.';return}
+ const keys=valid.map(x=>trackKey(x.songId,x.mode));
+ if(new Set(keys).size!==keys.length){$('importStatus').textContent='Dos archivos están asignados a la misma canción y versión. Corregí las asignaciones.';return}
+ $('saveImport').disabled=true;
+ try{
+  await putTracks(valid);importQueue=[];renderImportQueue();$('importStatus').textContent=valid.length+' pistas guardadas en este dispositivo.';stopAudio();await refreshTrack()
+ }catch(e){$('importStatus').textContent='No se pudieron guardar las pistas: '+(e.message||'Revisá el espacio disponible.')+' Los archivos originales no se modificaron.'}
+ finally{$('saveImport').disabled=false}
+}
+function stopAudio(){
+ audioToken++;activeTrackKey='';
+ if(audioURL){URL.revokeObjectURL(audioURL);audioURL=null}
+ $('player').pause();$('player').removeAttribute('src');$('player').load();$('player').classList.add('hidden');$('audioInput').value='';$('removeTrack').classList.add('hidden');$('audioStatus').textContent='No hay una pista importada para esta versión.'
+}
+async function refreshTrack(){
+ if(tab!=='songs'||!song)return;
+ document.querySelectorAll('[data-track-mode]').forEach(x=>{x.classList.toggle('active',x.dataset.trackMode===audioMode);x.setAttribute('aria-pressed',String(x.dataset.trackMode===audioMode))});
+ const key=trackKey(song,audioMode);
+ if(key===activeTrackKey&&audioURL)return;
+ stopAudio();const token=audioToken;
+ if(!audioDB){$('audioStatus').textContent='Almacenamiento local no disponible. Podés elegir un archivo para reproducirlo durante esta sesión.';return}
+ try{
+  const item=await audioRequest('readonly',store=>store.get(key));
+  if(token!==audioToken||tab!=='songs'||key!==trackKey(song,audioMode))return;
+  if(!item){$('audioStatus').textContent='No hay una pista guardada para esta canción y versión.';return}
+  activeTrackKey=key;audioURL=URL.createObjectURL(item.blob);$('player').src=audioURL;$('player').playbackRate=Number($('audioSpeed').value);$('player').loop=$('audioLoop').checked;$('player').classList.remove('hidden');$('removeTrack').classList.remove('hidden');$('audioStatus').textContent=item.name+' · Pista guardada en este dispositivo'
+ }catch(e){if(token===audioToken)$('audioStatus').textContent='No se pudo abrir la pista. Intentá importarla de nuevo.'}
+}
+async function importSingle(file){
+ if(!validAudio(file)){$('audioStatus').textContent='Formato de audio no compatible.';return}
+ const selectedSong=song, mode=audioMode;
+ if(audioDB){
+  try{await putTracks([{songId:selectedSong,mode,file}]);if(song===selectedSong&&audioMode===mode&&tab==='songs'){stopAudio();await refreshTrack()}return}
+  catch(e){$('audioStatus').textContent='No se pudo guardar. Se abrirá solo durante esta sesión.'}
+ }
+ if(song!==selectedSong||audioMode!==mode||tab!=='songs')return;
+ stopAudio();audioURL=URL.createObjectURL(file);activeTrackKey=trackKey(song,audioMode);$('player').src=audioURL;$('player').playbackRate=Number($('audioSpeed').value);$('player').loop=$('audioLoop').checked;$('player').classList.remove('hidden');$('audioStatus').textContent=file.name+' · Solo durante esta sesión.'
+}
+async function initAudioLibrary(){
+ try{audioDB=await openAudioDB();await refreshAudioIndex();if(tab==='songs')await refreshTrack()}
+ catch(e){$('importStatus').textContent='Este navegador no permite guardar pistas. Podés reproducir archivos de forma temporal.'}
+}
+
 function renderSongDetail(){const s=songBy(song);$('songDetail').classList.toggle('hidden',!s);if(!s){refreshHits();return}
  $('songTitle').textContent='#'+s.number+' · '+s.title;$('songPerformers').textContent=(s.performers||'Sin intérprete indicado')+' · Acto '+s.act;
  const blocks=getSongBlocks(song);$('songReader').replaceChildren();for(const b of blocks)$('songReader').append(renderBlock(b));
  if(blocks.length===1)$('songReader').append(node('p','empty','No hay letra cantada en este número del libreto.'));
- refreshHits()
+ refreshTrack();refreshHits()
 }
 function practiceTurns(){const blocks=blocksForScene(),turns=[];let cue=null,working=null;
  function flush(){if(working){turns.push(working);working=null}}
@@ -167,7 +269,16 @@ async function init(){try{
  $('resume').onclick=()=>{if(!saved.bookmark){$('searchStatus').textContent='Todavía no guardaste una escena.';return}role=data.roles.includes(saved.bookmark.role)?saved.bookmark.role:'';$('role').value=role;saved.role=role;changeScene(saved.bookmark.scene||'',true)};
  $('notes').oninput=()=>{saved.notes??={};saved.notes[role+'|'+(scene||'all')]=$('notes').value;$('noteStatus').textContent=save()?'Guardado en este dispositivo.':'No se pudo guardar en este navegador.'};
  $('goSongScene').onclick=()=>{const s=songBy(song);if(!s)return;changeScene(s.scene);requestAnimationFrame(()=>$(s.start)?.scrollIntoView({block:'start',behavior:'smooth'}))};
- $('audioInput').onchange=()=>{const file=$('audioInput').files[0];if(!file)return;if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(file);$('player').src=audioURL;$('player').classList.remove('hidden');$('audioStatus').textContent=file.name+' · Reproducción local';};
+ $('audioInput').onchange=()=>{const file=$('audioInput').files[0];if(file)importSingle(file)};
+ document.querySelectorAll('[data-track-mode]').forEach(b=>b.onclick=()=>{audioMode=b.dataset.trackMode;refreshTrack()});
+ $('importOriginal').onchange=()=>{queueFiles($('importOriginal').files,'original');$('importOriginal').value=''};
+ $('importKaraoke').onchange=()=>{queueFiles($('importKaraoke').files,'karaoke');$('importKaraoke').value=''};
+ $('saveImport').onclick=saveQueue;
+ $('cancelImport').onclick=()=>{importQueue=[];renderImportQueue();$('importStatus').textContent='Importación cancelada.'};
+ $('audioSpeed').onchange=()=>{$('player').playbackRate=Number($('audioSpeed').value)};
+ $('audioLoop').onchange=()=>{$('player').loop=$('audioLoop').checked};
+ $('removeTrack').onclick=async()=>{if(!song||!audioDB)return;const key=trackKey(song,audioMode);if(!confirm('¿Quitar la copia local de esta pista? El archivo original no se modifica.'))return;try{await audioRequest('readwrite',store=>store.delete(key));await refreshAudioIndex();stopAudio();refreshTrack()}catch(e){$('audioStatus').textContent='No se pudo quitar la pista.'}};
+ initAudioLibrary();
  renderSceneList();setTab('script');
  }catch(e){$('alert').classList.remove('hidden');$('alert').textContent=e.message;$('reader').textContent='No se pudo abrir la versión definitiva. Volvé a cargar la página.'}}
 init();
