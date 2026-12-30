@@ -12,6 +12,14 @@
 @media(max-width:390px){.brand{gap:8px}.brandmark{font-size:24px}.topnav{gap:2px}.topnav button{font-size:12px;padding:8px 5px}.summary h2{font-size:19px}.script .parallel{gap:0}.practice-card{padding:14px}.filter-grid{grid-template-columns:1fr}}
 @media print{header,.topnav,.sidebar,.summary .controls,.notes,.footer-nav,.song-info,.music-grid,.fineprint{display:none!important}body{background:white}.shell{display:block;max-width:none;padding:0}.reader{border:0;box-shadow:none;padding:0}.summary{display:none}.script{font-size:11pt}.script .song{print-color-adjust:exact;-webkit-print-color-adjust:exact}.script .own{background:none;box-shadow:none}.script .character,.script .heading{break-after:avoid}}
 .headerlink.print-button{background:transparent;border:1px solid #6a5b63;color:#f8f2ee;text-decoration:none;border-radius:8px;font-weight:600;min-height:40px;padding:8px 12px;cursor:pointer}.headerlink.print-button:hover{background:#43363e}@media print{.print-button{display:none!important}}.audio-library{padding:16px;margin:0 0 15px}.audio-library summary{font-weight:750;font-size:16px;cursor:pointer}.library-count{float:right;font-size:12px;font-weight:600;color:var(--muted)}.import-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.import-grid input,.track-player input[type=file]{max-width:100%;min-width:0;font-size:12px}.import-queue{display:grid;gap:8px;margin-top:12px}.queue-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,220px);gap:8px;align-items:center;background:#f5f0ea;padding:8px 10px;border-radius:8px}.queue-item span{font-size:12px;overflow-wrap:anywhere}.queue-item select{width:100%;max-width:100%;font-size:12px}.import-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.track-player{width:100%;border-top:1px solid var(--line);padding-top:12px}.track-mode{display:flex;gap:6px}.track-mode button{flex:1}.track-mode button.active{background:var(--red-pale);border-color:var(--red);color:var(--red-dark)}.track-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:10px 0}.track-tools label{display:flex;align-items:center;gap:6px}.track-tools .checkrow{margin:0}.track-tools select{min-height:38px;padding:6px}.track-player audio{width:100%}.track-player>label{margin-top:10px}@media(max-width:600px){.import-grid{grid-template-columns:1fr}.queue-item{grid-template-columns:1fr}.library-count{float:none;display:block}.audio-library{padding:12px}}@media print{.audio-library,.track-player{display:none!important}}.rjq-drive-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.rjq-drive-links a{display:inline-flex;align-items:center;padding:10px 12px;min-height:44px;border:1px solid #d8d0c7;border-radius:8px;background:#fff;color:var(--ink);font-weight:650;text-decoration:none}.rjq-drive-links a:hover,.rjq-drive-links a:focus-visible{background:#f0e7dc;}
+
+.rjq-zip-box{border:1px solid #d8d0c7;border-radius:10px;padding:14px;margin-top:14px;background:#f7f3ef}
+.rjq-zip-box h3{margin:0 0 6px;font-size:17px}.rjq-zip-box p{margin:6px 0}
+.rjq-zip-actions{display:flex;flex-direction:column;gap:8px;align-items:flex-start;margin:10px 0;min-width:0}
+.rjq-zip-actions label{font-weight:650;font-size:13px}.rjq-zip-actions input{max-width:100%;font-size:13px}
+.zip-download{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border-radius:8px;background:#982039;color:#fff;text-decoration:none;font-weight:700}
+.zip-download:hover,.zip-download:focus-visible{background:#74192c;color:#fff}
+#zipProgress{width:100%;height:12px;accent-color:#982039}#zipStatus{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -30,9 +38,17 @@
 <div class="footer-nav"><button id="lowerPrev">← Anterior</button><button id="lowerNext">Siguiente →</button></div>
 <section class="notes card"><h3>Mis notas de ensayo</h3><textarea id="notes" placeholder="Anotá movimientos, intenciones o indicaciones para esta escena…"></textarea><p id="noteStatus" class="notes-status">Se guardan en este dispositivo.</p></section>
 </section>
-<section id="songsView" class="hidden"><div class="summary"><div><h2>Canciones</h2><p class="sub" id="songMeta">24 números musicales</p></div></div><details id="audioLibrary" class="card audio-library" open><summary>Mis pistas de ensayo <span id="libraryCount" class="library-count">0 guardadas</span></summary><p class="fineprint">Descargá las pistas con tu cuenta autorizada de Google Drive. Importá originales y karaoke por separado. Los archivos quedan guardados solo en este navegador; no se suben a GitHub.</p><div class="rjq-drive-links" aria-label="Carpetas de audio en Google Drive"><a href="https://drive.google.com/drive/folders/1nVPTJbJgro4kG13ea2BAHiQIRHwL1qff" target="_blank" rel="noopener noreferrer">Originales editados ↗</a><a href="https://drive.google.com/drive/folders/1rT7n1x1KrzmW0V7UJsmUbpVB08UD7R4v" target="_blank" rel="noopener noreferrer">Karaoke editado ↗</a><a href="https://drive.google.com/drive/folders/1P1CsXUlD-gJKjIG7--KEtKWtf4wDJbP8" target="_blank" rel="noopener noreferrer">Texto hablado ↗</a><a href="https://drive.google.com/drive/folders/1rxMj4XJbWfe_K7lkatgSTO7yAir7oOHG" target="_blank" rel="noopener noreferrer">Carpeta completa ↗</a></div><p class="fineprint">Si no tenés acceso, solicitáselo a producción. Si descargás una carpeta como ZIP, descomprimila antes de importar los MP3. Para el texto hablado, reproducí las pistas directamente desde Drive o tu dispositivo.</p><div class="import-grid"><label>Originales editados<input id="importOriginal" type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label><label>Karaoke editado<input id="importKaraoke" type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label></div><p class="fineprint">Usá el número de canción del libreto al comienzo del nombre, por ejemplo: <strong>02 - We Will Rock You.mp3</strong>. Podés corregir cada asignación antes de guardar.</p><div id="importQueue" class="import-queue hidden"></div><div id="importActions" class="hidden import-actions"><button id="saveImport" class="primary" type="button">Guardar pistas asignadas</button><button id="cancelImport" type="button">Cancelar</button></div><p id="importStatus" class="fineprint" role="status" aria-live="polite"></p></details><div id="songGrid" class="music-grid"></div><div id="songDetail" class="hidden"><div class="song-info card"><div class="title"><h3 id="songTitle"></h3><p id="songPerformers"></p></div><button id="goSongScene">Ir a la escena ↗</button><div class="track-player"><div class="track-mode" role="group" aria-label="Versión de audio"><button type="button" data-track-mode="original" class="active">Original</button><button type="button" data-track-mode="karaoke">Karaoke</button></div><p class="fineprint" id="audioStatus" style="margin:6px 0">No hay una pista importada para esta versión.</p><audio id="player" controls preload="metadata" class="hidden"></audio><div class="track-tools"><label>Velocidad <select id="audioSpeed"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option selected value="1">1×</option><option value="1.1">1,1×</option><option value="1.25">1,25×</option></select></label><label class="checkrow"><input id="audioLoop" type="checkbox"> Repetir pista</label><button id="removeTrack" type="button" class="subtle hidden">Quitar pista</button></div><label>Importar archivo para esta canción y versión<input id="audioInput" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label></div></div><article id="songReader" class="reader script"></article></div></section>
+<section id="songsView" class="hidden"><div class="summary"><div><h2>Canciones</h2><p class="sub" id="songMeta">24 números musicales</p></div></div><details id="audioLibrary" class="card audio-library" open><summary>Mis pistas de ensayo <span id="libraryCount" class="library-count">0 guardadas</span></summary><div class="rjq-zip-box">
+<h3>Cargar las canciones de una vez</h3>
+<p class="fineprint">Paquete v1.0: 41 pistas (20 originales + 21 karaoke). Descargá el ZIP una sola vez y seleccionalo acá, sin descomprimir. Las pistas se identifican y se guardan en este navegador.</p>
+<div class="rjq-zip-actions"><a class="zip-download" href="https://drive.google.com/file/d/1rE-h-ynxD0Y155f9zAfgM5PwRR4ry1Yg/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Descargar paquete ZIP (102 MB) ↗</a><label for="importZip">Importar ZIP descargado</label><input type="file" id="importZip" accept=".zip,application/zip,application/x-zip-compressed" disabled></div>
+<progress id="zipProgress" class="hidden" max="1" value="0" aria-label="Progreso de la importación"></progress>
+<p class="fineprint" id="zipStatus" role="status" aria-live="polite">Preparando almacenamiento local…</p>
+</div>
+<p class="fineprint">También podés descargar e importar pistas individuales. Los archivos de audio quedan en tu navegador; no se suben a GitHub.</p><div class="rjq-drive-links" aria-label="Carpetas de audio en Google Drive"><a href="https://drive.google.com/drive/folders/1nVPTJbJgro4kG13ea2BAHiQIRHwL1qff" target="_blank" rel="noopener noreferrer">Originales editados ↗</a><a href="https://drive.google.com/drive/folders/1rT7n1x1KrzmW0V7UJsmUbpVB08UD7R4v" target="_blank" rel="noopener noreferrer">Karaoke editado ↗</a><a href="https://drive.google.com/drive/folders/1P1CsXUlD-gJKjIG7--KEtKWtf4wDJbP8" target="_blank" rel="noopener noreferrer">Texto hablado ↗</a><a href="https://drive.google.com/drive/folders/1rxMj4XJbWfe_K7lkatgSTO7yAir7oOHG" target="_blank" rel="noopener noreferrer">Carpeta completa ↗</a></div><p class="fineprint">Si no tenés acceso, solicitáselo a producción. El ZIP oficial se importa arriba sin descomprimir; si descargás una carpeta como ZIP directamente desde Drive, descomprimila para la importación individual. Para texto hablado, reproducí las pistas desde Drive o tu dispositivo.</p><div class="import-grid"><label>Originales editados<input id="importOriginal" type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label><label>Karaoke editado<input id="importKaraoke" type="file" multiple accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label></div><p class="fineprint">Usá el número de canción del libreto al comienzo del nombre, por ejemplo: <strong>02 - We Will Rock You.mp3</strong>. Podés corregir cada asignación antes de guardar.</p><div id="importQueue" class="import-queue hidden"></div><div id="importActions" class="hidden import-actions"><button id="saveImport" class="primary" type="button">Guardar pistas asignadas</button><button id="cancelImport" type="button">Cancelar</button></div><p id="importStatus" class="fineprint" role="status" aria-live="polite"></p></details><div id="songGrid" class="music-grid"></div><div id="songDetail" class="hidden"><div class="song-info card"><div class="title"><h3 id="songTitle"></h3><p id="songPerformers"></p></div><button id="goSongScene">Ir a la escena ↗</button><div class="track-player"><div class="track-mode" role="group" aria-label="Versión de audio"><button type="button" data-track-mode="original" class="active">Original</button><button type="button" data-track-mode="karaoke">Karaoke</button></div><p class="fineprint" id="audioStatus" style="margin:6px 0">No hay una pista importada para esta versión.</p><audio id="player" controls preload="metadata" class="hidden"></audio><div class="track-tools"><label>Velocidad <select id="audioSpeed"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option selected value="1">1×</option><option value="1.1">1,1×</option><option value="1.25">1,25×</option></select></label><label class="checkrow"><input id="audioLoop" type="checkbox"> Repetir pista</label><button id="removeTrack" type="button" class="subtle hidden">Quitar pista</button></div><label>Importar archivo para esta canción y versión<input id="audioInput" type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.flac,.aac,.opus"></label></div></div><article id="songReader" class="reader script"></article></div></section>
 <section id="practiceView" class="hidden"><div class="summary"><div><h2>Memorizar</h2><p class="sub" id="practiceMeta">Practicá tus intervenciones con sus pies.</p></div></div><div id="practiceBody" class="card practice-card"></div></section>
 </main></div>
+<script src="rjq-package.js"></script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
@@ -214,9 +230,67 @@ async function importSingle(file){
  if(song!==selectedSong||audioMode!==mode||tab!=='songs')return;
  stopAudio();audioURL=URL.createObjectURL(file);activeTrackKey=trackKey(song,audioMode);$('player').src=audioURL;$('player').playbackRate=Number($('audioSpeed').value);$('player').loop=$('audioLoop').checked;$('player').classList.remove('hidden');$('audioStatus').textContent=file.name+' · Solo durante esta sesión.'
 }
+// ZIP package import: verify each track before writing any recording.
+let packageBusy=false;
+async function importRehearsalPackage(file){
+  if(!file||packageBusy)return;
+  const status=$('zipStatus'), input=$('importZip'), progress=$('zipProgress');
+  if(importQueue.length){status.textContent='Guardá o cancelá la importación manual pendiente antes de cargar el ZIP.';return}
+  if(!audioDB){status.textContent='No hay almacenamiento local disponible. Probá en el navegador habitual, fuera del modo privado.';return}
+  if(!window.RJQPackage){status.textContent='No se cargó el importador. Recargá la página e intentá otra vez.';return}
+  packageBusy=true;input.disabled=true;
+  const manualIds=['importOriginal','importKaraoke','audioInput','removeTrack'];
+  const previous=manualIds.map(id=>$(id).disabled);
+  manualIds.forEach(id=>$(id).disabled=true);
+  progress.classList.remove('hidden');progress.max=1;progress.value=0;
+  status.textContent='Leyendo paquete…';
+  try{
+    const pkg=await window.RJQPackage.inspect(file,data.songs);
+    const pending=[];let unchanged=0,custom=0,updated=0,added=0,checked=0;
+    progress.max=pkg.tracks.length;
+    for(const t of pkg.tracks){
+      status.textContent='Verificando '+(checked+1)+' de '+pkg.tracks.length+' pistas…';
+      const blob=await pkg.readTrack(t),key=trackKey(t.songId,t.mode);
+      const prior=await audioRequest('readonly',store=>store.get(key));
+      if(prior?.blob&&prior.blob.size===t.bytes&&
+        (prior.sha256===t.sha256||(!prior.sha256&&await window.RJQPackage.sha256(prior.blob)===t.sha256))){
+        unchanged++;
+      }else{
+        if(prior){updated++;if(!prior.packageVersion)custom++}else added++;
+        pending.push({key,songId:t.songId,mode:t.mode,name:t.filename,blob,
+          modified:Date.now(),packageVersion:pkg.version,sha256:t.sha256});
+      }
+      progress.value=++checked;
+    }
+    if(custom&&!confirm('El paquete reemplazará '+custom+' pista(s) importada(s) manualmente. ¿Continuar?')){
+      status.textContent='Importación cancelada. No se modificó ninguna pista.';
+      return;
+    }
+    if(pending.length){
+      status.textContent='Guardando '+pending.length+' pistas en este dispositivo. No cierres la página…';
+      // One transaction: if browser storage is full, nothing is partially replaced.
+      await audioRequest('readwrite',store=>{for(const item of pending)store.put(item)});
+      await refreshAudioIndex();
+      stopAudio();
+      if(tab==='songs')await refreshTrack();
+    }
+    $('audioLibrary').open=true;
+    status.textContent='Paquete v'+pkg.version+': '+added+' nuevas, '+updated+' actualizadas, '+unchanged+' sin cambios. Listo para ensayar.';
+    progress.value=progress.max;
+  }catch(e){
+    const space=e?.name==='QuotaExceededError';
+    status.textContent=space?'No hay espacio suficiente en este navegador. Liberá espacio e intentá de nuevo. No se guardaron pistas nuevas.':
+      'No se pudo importar el ZIP: '+(e?.message||'error desconocido')+'. Revisá el archivo y volvé a intentar.';
+  }finally{
+    packageBusy=false;input.disabled=false;input.value='';
+    manualIds.forEach((id,i)=>$(id).disabled=previous[i]);
+    progress.classList.add('hidden');
+  }
+}
+
 async function initAudioLibrary(){
- try{audioDB=await openAudioDB();await refreshAudioIndex();if(tab==='songs')await refreshTrack()}
- catch(e){$('importStatus').textContent='Este navegador no permite guardar pistas. Podés reproducir archivos de forma temporal.'}
+ try{audioDB=await openAudioDB();await refreshAudioIndex();$('importZip').disabled=false;$('zipStatus').textContent='Elegí el ZIP oficial de RJQ para importar las pistas.';if(tab==='songs')await refreshTrack()}
+ catch(e){$('importStatus').textContent='Este navegador no permite guardar pistas. Podés reproducir archivos de forma temporal.';$('zipStatus').textContent='Este navegador no permite guardar el paquete localmente.'}
 }
 
 function renderSongDetail(){const s=songBy(song);$('songDetail').classList.toggle('hidden',!s);if(!s){refreshHits();return}
@@ -272,6 +346,7 @@ async function init(){try{
  $('goSongScene').onclick=()=>{const s=songBy(song);if(!s)return;changeScene(s.scene);requestAnimationFrame(()=>$(s.start)?.scrollIntoView({block:'start',behavior:'smooth'}))};
  $('audioInput').onchange=()=>{const file=$('audioInput').files[0];if(file)importSingle(file)};
  document.querySelectorAll('[data-track-mode]').forEach(b=>b.onclick=()=>{audioMode=b.dataset.trackMode;refreshTrack()});
+ $('importZip').onchange=()=>{const file=$('importZip').files[0];if(file)importRehearsalPackage(file)};
  $('importOriginal').onchange=()=>{queueFiles($('importOriginal').files,'original');$('importOriginal').value=''};
  $('importKaraoke').onchange=()=>{queueFiles($('importKaraoke').files,'karaoke');$('importKaraoke').value=''};
  $('saveImport').onclick=saveQueue;
@@ -286,3 +361,4 @@ init();
 </script>
 </body>
 </html>
+
