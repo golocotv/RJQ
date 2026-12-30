@@ -14,7 +14,7 @@
 .headerlink.print-button{background:transparent;border:1px solid #6a5b63;color:#f8f2ee;text-decoration:none;border-radius:8px;font-weight:600;min-height:40px;padding:8px 12px;cursor:pointer}.headerlink.print-button:hover{background:#43363e}@media print{.print-button{display:none!important}}.audio-library{padding:16px;margin:0 0 15px}.audio-library summary{font-weight:750;font-size:16px;cursor:pointer}.library-count{float:right;font-size:12px;font-weight:600;color:var(--muted)}.import-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}.import-grid input,.track-player input[type=file]{max-width:100%;min-width:0;font-size:12px}.import-queue{display:grid;gap:8px;margin-top:12px}.queue-item{display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,220px);gap:8px;align-items:center;background:#f5f0ea;padding:8px 10px;border-radius:8px}.queue-item span{font-size:12px;overflow-wrap:anywhere}.queue-item select{width:100%;max-width:100%;font-size:12px}.import-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}.track-player{width:100%;border-top:1px solid var(--line);padding-top:12px}.track-mode{display:flex;gap:6px}.track-mode button{flex:1}.track-mode button.active{background:var(--red-pale);border-color:var(--red);color:var(--red-dark)}.track-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:10px 0}.track-tools label{display:flex;align-items:center;gap:6px}.track-tools .checkrow{margin:0}.track-tools select{min-height:38px;padding:6px}.track-player audio{width:100%}.track-player>label{margin-top:10px}@media(max-width:600px){.import-grid{grid-template-columns:1fr}.queue-item{grid-template-columns:1fr}.library-count{float:none;display:block}.audio-library{padding:12px}}@media print{.audio-library,.track-player{display:none!important}}</style>
 </head>
 <body>
-<header><div class="brand"><div class="brandmark">RJQ</div><div><h1>Sala de ensayos</h1><small>Romeo + Julieta + Queen · Libreto español v1.1</small></div></div><button class="headerlink print-button" id="printPage" type="button">Imprimir</button></header>
+<header><div class="brand"><div class="brandmark">RJQ</div><div><h1>Sala de ensayos</h1><small>Romeo + Julieta + Queen · Libreto español v2.0</small></div></div><button class="headerlink print-button" id="printPage" type="button">Imprimir</button></header>
 <nav class="topnav" aria-label="Modos de ensayo"><button data-tab="script" class="active">Libreto</button><button data-tab="songs">Canciones</button><button data-tab="practice">Memorizar</button><button class="font-button" id="fontDown" aria-label="Reducir texto">A−</button><button class="font-button" id="fontUp" aria-label="Aumentar texto">A+</button></nav>
 <div class="shell">
 <aside class="sidebar">
@@ -85,7 +85,7 @@ function renderScript(){
  if(role&&$('onlyMine').checked&&!visibleCount)out.append(node('p','empty','Este personaje no tiene intervenciones en esta selección.'));
  $('sectionTitle').textContent=sceneName(scene);
  const s=data.scenes.find(x=>x.id===scene);
- $('sectionMeta').textContent=(s?'Acto '+s.act:'2 actos · '+data.scenes.filter(x=>x.title.startsWith('ESCENA')).length+' escenas')+(role?' · '+visibleCount+' líneas de '+role:' · Libreto v1.1');
+ $('sectionMeta').textContent=(s?'Acto '+s.act:'2 actos · '+data.scenes.filter(x=>x.title.startsWith('ESCENA')).length+' escenas')+(role?' · '+visibleCount+' líneas de '+role:' · Libreto v2.0');
  const idx=data.scenes.findIndex(x=>x.id===scene);
  for(const key of ['prevScene','lowerPrev'])$(key).disabled=idx<0;
  for(const key of ['nextScene','lowerNext'])$(key).disabled=idx>=data.scenes.length-1;
@@ -253,8 +253,8 @@ function setTab(newTab){tab=newTab;$('sceneMobile').value=scene;document.querySe
 $('printPage').onclick=()=>window.print();
 function setFont(delta){font=Math.max(14,Math.min(27,font+delta));document.documentElement.style.setProperty('--font',font+'px');saved.font=font;save()}
 async function init(){try{
- const r=await fetch('libreto-v1.0.json',{cache:'no-cache'});if(!r.ok)throw Error('No se pudo cargar el libreto ('+r.status+').');data=await r.json();
- if(data.version!=='1.1'||data.songs.length!==24||!data.blocks.length)throw Error('El libreto no está completo.');
+ const r=await fetch('libreto-v2.0.json',{cache:'no-cache'});if(!r.ok)throw Error('No se pudo cargar el libreto ('+r.status+').');data=await r.json();
+ if(data.version!=='2.0'||data.songs.length!==24||!data.blocks.length)throw Error('El libreto no está completo.');
  role=data.roles.includes(saved.role)?saved.role:'';scene=data.scenes.some(s=>s.id===saved.scene)?saved.scene:'';
  $('role').replaceChildren(new Option('Todos los personajes',''),...data.roles.map(r=>new Option(r,r)));$('role').value=role;$('onlyMine').checked=!!saved.onlyMine&&!!role;
  $('role').onchange=()=>{role=$('role').value;saved.role=role;if(!role){$('onlyMine').checked=false;saved.onlyMine=false}step=0;revealed=false;save();setTab(tab)};
