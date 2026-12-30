@@ -254,7 +254,7 @@ $('printPage').onclick=()=>window.print();
 function setFont(delta){font=Math.max(14,Math.min(27,font+delta));document.documentElement.style.setProperty('--font',font+'px');saved.font=font;save()}
 async function init(){try{
  const r=await fetch('libreto-v1.0.json',{cache:'no-cache'});if(!r.ok)throw Error('No se pudo cargar el libreto ('+r.status+').');data=await r.json();
- if(data.version!=='1.0'||data.songs.length!==24||!data.blocks.length)throw Error('El libreto no está completo.');
+ if(data.version!=='1.1'||data.songs.length!==24||!data.blocks.length)throw Error('El libreto no está completo.');
  role=data.roles.includes(saved.role)?saved.role:'';scene=data.scenes.some(s=>s.id===saved.scene)?saved.scene:'';
  $('role').replaceChildren(new Option('Todos los personajes',''),...data.roles.map(r=>new Option(r,r)));$('role').value=role;$('onlyMine').checked=!!saved.onlyMine&&!!role;
  $('role').onchange=()=>{role=$('role').value;saved.role=role;if(!role){$('onlyMine').checked=false;saved.onlyMine=false}step=0;revealed=false;save();setTab(tab)};
